@@ -1,0 +1,2 @@
+'序号', '图片名称', '录入时间', '识别结果', '目标数目', '用时', '保存路径'
+1, 'C:/Users/Lyh/Desktop/05人工智能应用作品提交要求/素材与源码/yolov8/yolov8/code_yolov8/input.jpg', '2025-04-03 15:06:47', [['pitted_surface_0', 0.95, [4.4308662, 0.0, 199.29538, 199.71321]]], 1, '0.21s', 'C:\\Users\\Lyh\\Desktop\\05人工智能应用作品提交要求\\素材与源码\\yolov8\\yolov8\\code_yolov8\\output\\2025_04_03_15_06_40\\img_result\\input.jpg'

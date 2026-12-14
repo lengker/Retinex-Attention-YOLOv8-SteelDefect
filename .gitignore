@@ -1,0 +1,29 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# PyInstaller / Build
+dist/
+build/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime logs & TensorBoard events
+logs/
+*.log
+events.out.tfevents.*
+
+# Documents (excluded)
+*.docx
+*.doc
+*.pdf
+*.pptx
+*.ppt

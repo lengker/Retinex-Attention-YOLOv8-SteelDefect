@@ -1,0 +1,20 @@
+
+
+
+
+# yolov8s
+python ./train.py --epochs 500 --yaml ultralytics/cfg/models/v8/yolov8s.yaml --cfg ultralytics/cfg/default.yaml --data ultralytics/cfg/datasets/coco_NEU_DET.yaml --weights weights/yolov8s.pt --workers 1 --batch 4
+
+
+# yolov8s-attention-SE.yaml
+python ./train.py --epochs 500 --yaml ultralytics/cfg/models/v8/det_self/yolov8s-attention-SE.yaml --cfg ultralytics/cfg/default.yaml --data ultralytics/cfg/datasets/coco_NEU_DET.yaml --weights weights/yolov8s.pt --workers 1 --batch 4
+
+
+# 评估
+python ./val.py --data  ultralytics/cfg/datasets/coco_NEU_DET.yaml --weight ../weights/yolov8s.yaml/weights/best.pt
+
+
+
+# UI.ui转UI.py
+pyuic5 -x UI.ui -o UI.py
+

@@ -1,0 +1,33 @@
+# 动态配置参数
+DYNAMIC_CONFIG:
+  # 置信度阈值范围
+  CONFIDENCE_THRESHOLD:
+    MIN: 0.1
+    MAX: 0.9
+    DEFAULT: 0.4
+    STEP: 0.05
+  
+  # 检测参数
+  DETECTION:
+    MAX_DETECTIONS: 100
+    IOU_THRESHOLD: 0.45
+    AGNOSTIC_NMS: false
+  
+  # 界面设置
+  UI:
+    THEME: "dark"  # dark, light
+    LANGUAGE: "zh"  # zh, en
+    AUTO_SAVE: true
+    SHOW_CONFIDENCE: true
+  
+  # 日志设置
+  LOGGING:
+    LEVEL: "INFO"  # DEBUG, INFO, WARNING, ERROR
+    MAX_SIZE: "10MB"
+    BACKUP_COUNT: 5
+  
+  # 统计设置
+  STATISTICS:
+    ENABLE_REAL_TIME: true
+    UPDATE_INTERVAL: 1000  # milliseconds
+    SHOW_CHARTS: false
