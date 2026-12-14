@@ -1,0 +1,15 @@
+Validating runs\train\exp\weights\best.pt...
+Ultralytics YOLOv8.0.203  Python-3.8.10 torch-1.9.0+cu111 CUDA:0 (NVIDIA GeForce RTX 3090, 24575MiB)
+YOLOv8s summary (fused): 1680 layers, 11127906 parameters, 0 gradients, 28.4 FLOPs
+                  Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 200/200 [02:11
+                   all        1740       3890      0.95       0.92       0.93      0.85
+               crazing        1740        790      0.9        0.88       0.9       0.8
+             inclusion        1740        870      0.94       0.9        0.92      0.83
+               patches        1740        740      0.96      0.93        0.94      0.86
+        pitted_surface        1740        390      0.95      0.92        0.93      0.84
+       rolled-in_scale        1740        650      0.93       0.9        0.91      0.82
+             scratches        1740        450      0.97      0.94        0.95      0.87
+
+
+
+

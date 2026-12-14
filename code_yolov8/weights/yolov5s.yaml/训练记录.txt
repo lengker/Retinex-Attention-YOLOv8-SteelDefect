@@ -1,0 +1,15 @@
+
+Fusing layers...
+YOLOv5s summary: 157 layers, 7026307 parameters, 0 gradients, 15.8 GFLOPs
+val: Scanning 'D:\lg\BaiduSyncdisk\project\person_code\project_self\steels\data\NEU-DET\yolo\labels\val' images and lab
+val: WARNING  Cache directory D:\lg\BaiduSyncdisk\project\person_code\project_self\steels\data\NEU-DET\yolo\labels is not writeable: [WinError 183] : 'D:\\lg\\BaiduSyncdisk\\project\\person_code\\project_self\\steels\\data\\NEU-DET\\yolo\\labels\\val.cache.npy' -> 'D:\\lg\\BaiduSyncdisk\\project\\person_code\\project_self\\steels\\data\\NEU-DET\\yolo\\labels\\val.cache'
+                 Class     Images  Instances          P          R      mAP50   mAP50-95: 100%|██████████| 6/6 [00:02<0
+                   all        174        389      0.751      0.748      0.765      0.438
+               crazing        174         79      0.545      0.455      0.441      0.155
+             inclusion        174         87      0.758      0.851      0.878      0.469
+               patches        174         74      0.865      0.865      0.908      0.597
+        pitted_surface        174         39      0.898      0.821      0.899      0.609
+       rolled-in_scale        174         65      0.602      0.569      0.524      0.232
+             scratches        174         45      0.839      0.928      0.938      0.566
+Speed: 0.7ms pre-process, 3.2ms inference, 1.1ms NMS per image at shape (32, 3, 640, 640)
+Results saved to runs\val\exp3
