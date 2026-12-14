@@ -1,3 +1,0 @@
-'序号', '图片名称', '录入时间', '识别结果', '目标数目', '用时', '保存路径'
-1, 'C:/Users/Lyh/Desktop/05人工智能应用作品提交要求/素材与源码/yolov8/yolov8/data/NEU-DET/yolo/images/train/inclusion_297.jpg', '2025-04-03 15:14:30', [['inclusion_0', 0.86, [19.657711, 0.52368164, 59.702587, 190.02225]]], 1, '0.99s', 'C:\\Users\\Lyh\\Desktop\\05人工智能应用作品提交要求\\素材与源码\\yolov8\\yolov8\\code_yolov8\\output\\2025_04_03_15_14_00\\img_result\\inclusion_297.jpg'
-2, 'C:/Users/Lyh/Desktop/05人工智能应用作品提交要求/素材与源码/yolov8/yolov8/data/NEU-DET/yolo/images/train/inclusion_297.jpg', '2025-04-03 15:14:30', [['inclusion_0', 0.69, [22.739782, 42.663998, 50.563183, 191.0305]]], 1, '0.15s', 'C:\\Users\\Lyh\\Desktop\\05人工智能应用作品提交要求\\素材与源码\\yolov8\\yolov8\\code_yolov8\\output\\2025_04_03_15_14_00\\img_result\\inclusion_297.jpg'

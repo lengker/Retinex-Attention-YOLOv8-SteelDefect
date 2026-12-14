@@ -16,10 +16,16 @@ build/
 .DS_Store
 Thumbs.db
 
-# Runtime logs & TensorBoard events
+# Runtime logs, outputs, records & TensorBoard events
 logs/
+output/
 *.log
+*.xls
+*.xlsx
 events.out.tfevents.*
+训练记录
+训练记录.txt
+extractedCode.txt
 
 # Documents (excluded)
 *.docx

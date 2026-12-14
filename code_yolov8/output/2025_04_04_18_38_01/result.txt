@@ -1,3 +1,0 @@
-'序号', '图片名称', '录入时间', '识别结果', '目标数目', '用时', '保存路径'
-1, 'C:/Users/Lyh/Desktop/05人工智能应用作品提交要求/素材与源码/yolov8/yolov8/code_yolov8/input3.jpg', '2025-04-04 18:38:39', [['pitted_surface_0', 0.42, [1.2532425, 0.11659622, 199.21588, 190.8598]]], 1, '0.1s', 'C:\\Users\\Lyh\\Desktop\\05人工智能应用作品提交要求\\素材与源码\\yolov8\\yolov8\\code_yolov8\\output\\2025_04_04_18_38_01\\img_result\\input3.jpg'
-2, 'C:/Users/Lyh/Desktop/05人工智能应用作品提交要求/素材与源码/yolov8/yolov8/code_yolov8/enhanced_output1.jpg', '2025-04-04 18:38:51', [['scratches_0', 0.75, [0.07581711, 77.31348, 199.62482, 99.13359]]], 1, '0.04s', 'C:\\Users\\Lyh\\Desktop\\05人工智能应用作品提交要求\\素材与源码\\yolov8\\yolov8\\code_yolov8\\output\\2025_04_04_18_38_01\\img_result\\enhanced_output1.jpg'
